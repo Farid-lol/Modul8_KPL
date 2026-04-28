@@ -1,0 +1,15 @@
+C:\Users\R9480\Documents\KPL\Praktikum Modul 8\modul8_103082400024\modul8_103082400024\modul8_103082400024\bin\Debug\net10.0\modul8_103082400024.exe
+C:\Users\R9480\Documents\KPL\Praktikum Modul 8\modul8_103082400024\modul8_103082400024\modul8_103082400024\bin\Debug\net10.0\modul8_103082400024.deps.json
+C:\Users\R9480\Documents\KPL\Praktikum Modul 8\modul8_103082400024\modul8_103082400024\modul8_103082400024\bin\Debug\net10.0\modul8_103082400024.runtimeconfig.json
+C:\Users\R9480\Documents\KPL\Praktikum Modul 8\modul8_103082400024\modul8_103082400024\modul8_103082400024\bin\Debug\net10.0\modul8_103082400024.dll
+C:\Users\R9480\Documents\KPL\Praktikum Modul 8\modul8_103082400024\modul8_103082400024\modul8_103082400024\bin\Debug\net10.0\modul8_103082400024.pdb
+C:\Users\R9480\Documents\KPL\Praktikum Modul 8\modul8_103082400024\modul8_103082400024\modul8_103082400024\obj\Debug\net10.0\modul8_103082400024.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\R9480\Documents\KPL\Praktikum Modul 8\modul8_103082400024\modul8_103082400024\modul8_103082400024\obj\Debug\net10.0\modul8_103082400024.AssemblyInfoInputs.cache
+C:\Users\R9480\Documents\KPL\Praktikum Modul 8\modul8_103082400024\modul8_103082400024\modul8_103082400024\obj\Debug\net10.0\modul8_103082400024.AssemblyInfo.cs
+C:\Users\R9480\Documents\KPL\Praktikum Modul 8\modul8_103082400024\modul8_103082400024\modul8_103082400024\obj\Debug\net10.0\modul8_103082400024.csproj.CoreCompileInputs.cache
+C:\Users\R9480\Documents\KPL\Praktikum Modul 8\modul8_103082400024\modul8_103082400024\modul8_103082400024\obj\Debug\net10.0\modul8_103082400024.sourcelink.json
+C:\Users\R9480\Documents\KPL\Praktikum Modul 8\modul8_103082400024\modul8_103082400024\modul8_103082400024\obj\Debug\net10.0\modul8_103082400024.dll
+C:\Users\R9480\Documents\KPL\Praktikum Modul 8\modul8_103082400024\modul8_103082400024\modul8_103082400024\obj\Debug\net10.0\refint\modul8_103082400024.dll
+C:\Users\R9480\Documents\KPL\Praktikum Modul 8\modul8_103082400024\modul8_103082400024\modul8_103082400024\obj\Debug\net10.0\modul8_103082400024.pdb
+C:\Users\R9480\Documents\KPL\Praktikum Modul 8\modul8_103082400024\modul8_103082400024\modul8_103082400024\obj\Debug\net10.0\modul8_103082400024.genruntimeconfig.cache
+C:\Users\R9480\Documents\KPL\Praktikum Modul 8\modul8_103082400024\modul8_103082400024\modul8_103082400024\obj\Debug\net10.0\ref\modul8_103082400024.dll
